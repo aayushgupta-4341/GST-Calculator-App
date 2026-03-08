@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GST Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>GST Calculator</h2>
+    <input type="number" id="amount" placeholder="Enter Amount">
+
+    <select id="gstSelect">
+        <option value="3">3% GST</option>
+        <option value="5">5% GST</option>
+        <option value="9">9% GST</option>
+        <option value="18">18% GST</option>
+        <option value="custom">Custom GST</option>
+    </select>
+
+    <input type="number" id="customGST" placeholder="Enter Custom GST %" class="hidden">
+    <button id="calculateBtn">Calculate</button>
+    <h3 id="result"></h3>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
